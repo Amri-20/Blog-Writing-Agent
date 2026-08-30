@@ -1,0 +1,13 @@
+python-dotenv
+langchain-text-splitters
+langchain-community
+langchain-core
+langchain-huggingface
+langchain-openai
+langgraph
+langgraph-checkpoint-sqlite
+faiss-cpu
+pypdf
+ddgs
+streamlit
+requests
